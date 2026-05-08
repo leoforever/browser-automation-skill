@@ -1,0 +1,13 @@
+# Git
+.git/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# OpenClaw specific (local to each installation)
+*.local.*
